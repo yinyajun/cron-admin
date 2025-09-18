@@ -26,5 +26,5 @@ func main() {
 
 ## Web-UI
 
-<img src="./example/ui.png" alt="ui" style="zoom: 33%;" />
+<img src="./doc/ui.png" alt="ui" style="zoom: 33%;" />
 
